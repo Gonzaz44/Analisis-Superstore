@@ -1,7 +1,7 @@
 # Análisis comercial de SuperStore (2014-2017)
 
 Análisis de ventas, rentabilidad, clientes, geografía y envíos de una tienda de EE. UU.
-![Dashboard de SuperStore](Análisis Comercial de Superstore (2).png)
+![Dashboard de SuperStore](dashboard.png)
 
 ## Herramientas
 - SQL (MySQL): limpieza y análisis
