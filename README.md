@@ -1,1 +1,3 @@
-# Analisis-Superstore
+- `SuperStore proyecto.pdf`: informe con conclusiones y recomendaciones
+- `Superstore.pbix`: dashboard de Power BI
+- `Superstore.sql`: limpieza y consultas
